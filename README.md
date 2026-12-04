@@ -5,7 +5,7 @@ A fun and interactive browser-based game where players estimate a randomly gener
 Try me https://anglepredictor.vercel.app/
 
 ---
-<img width="1243" height="833" alt="image" src="https://github.com/user-attachments/assets/5dbe752a-a293-497d-8525-2ec14f5f8088" />
+<img width="243" height="333" alt="image" src="https://github.com/user-attachments/assets/5dbe752a-a293-497d-8525-2ec14f5f8088" />
 
 
 ## Features
