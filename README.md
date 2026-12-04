@@ -2,7 +2,11 @@
 
 A fun and interactive browser-based game where players estimate a randomly generated angle between **0° and 360°**. The game provides directional **Hot/Cold** hints, a **5-life system**, and a **history log** to help players narrow down the correct answer.
 
+Try me https://anglepredictor.vercel.app/
+
 ---
+<img width="1243" height="833" alt="image" src="https://github.com/user-attachments/assets/5dbe752a-a293-497d-8525-2ec14f5f8088" />
+
 
 ## Features
 
